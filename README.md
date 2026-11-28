@@ -1,15 +1,20 @@
-![Provident Foundations banner](../../Core/Provident%20Foundations%20Framework/Provident.Foundations/PFBanner.png)
+﻿![Provident Foundations banner](PFBanner.png)
 
-# Provident Foundations WPF Controls
+# Provident Foundations Framework
 
-A small set of WPF controls and application helpers for Windows desktop applications, including Visual Studio-style solution and diagnostic views.
+The core Provident Foundations library supplies reusable building blocks for .NET applications and for the other libraries in this repository. It consolidates common functionality from the original framework under the `Provident.Foundations` namespaces.
 
 ## What's included
 
-- `SolutionExplorerControl` displays a Visual Studio solution model and raises events for node activation and solution closure.
-- `ErrorListControl` displays diagnostics, filters by severity and raises a file-open request when a row is activated. Call `RefreshResults()` after modifying an existing results collection.
-- `ProvidentWindowBase`, an open-solution dialog service, a view-model base, an asynchronous parameterized command and a double-click behavior.
+- **Application abstractions:** disposable, property-aware, exception-tracking, logging and business-object base classes; repository and operation-result contracts.
+- **Data and validation:** collections, common value types, conversion helpers, attributes and validation messages.
+- **Infrastructure:** file and serialization utilities, logging, TCP networking helpers, and security and cryptography types.
+- **Supporting utilities:** events, extensions, console helpers, state and financial types.
+
+For example, `Provident.Foundations.Abstractions` includes `DisposableObjectBase`, `PropertyAwareBase`, `ExceptionTrackingBase`, `BusinessBase` and the `IOperationResult` contracts. `LoggableBase` is in `Provident.Foundations.Abstractions.Logging`.
 
 ## Requirements and use
 
-The project targets **.NET 11 for Windows** (`net11.0-windows`), enables WPF, and currently specifies x64 as its platform target. Reference the project from a compatible WPF application and bind or supply the relevant solution models and diagnostic entries. The application handles file-opening requests; the controls do not open source files on their own. The project references the core and Visual Studio framework libraries.
+The project targets **.NET 11** (`net11.0`) and currently specifies x64 as its platform target. Reference the `Provident.Foundations` package or the project from a compatible application. Some individual APIs are platform-specific; consult their platform annotations and documentation.
+
+The library is provided without guarantees; evaluate its suitability for your application before use. See `License.txt` for licensing terms.

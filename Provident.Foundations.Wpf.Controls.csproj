@@ -22,9 +22,13 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <Compile Remove="Properties\**" />
     <Compile Remove="Provident-Foundations-Wpf-Controls\**" />
+    <EmbeddedResource Remove="Properties\**" />
     <EmbeddedResource Remove="Provident-Foundations-Wpf-Controls\**" />
+    <None Remove="Properties\**" />
     <None Remove="Provident-Foundations-Wpf-Controls\**" />
+    <Page Remove="Properties\**" />
     <Page Remove="Provident-Foundations-Wpf-Controls\**" />
   </ItemGroup>
 
@@ -354,12 +358,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Core\Provident Foundations Framework\Provident.Foundations\Provident.Foundations.csproj" />
-    <ProjectReference Include="..\..\SQL\Provident-Foundations-Sql-Framework\Provident Foundation SQL Framework\Provident Foundation SQL Framework.csproj" />
-    <ProjectReference Include="..\..\SQL\Provident-Visual-Studio-Framework\Provident Visual Studio Framework.csproj" />
-  </ItemGroup>
-
-  <ItemGroup>
     <Resource Include="Resources\ASPFile.png" />
     <Resource Include="Resources\ASPGenericHandlerFile.png" />
     <Resource Include="Resources\ASPRazorFile.png" />
@@ -674,11 +672,9 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Properties\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Provident.Foundations" Version="11.98.3" />
+    <PackageReference Include="Provident.Foundations.SqlServer" Version="11.98.3" />
   </ItemGroup>
 
 </Project>
