@@ -11,7 +11,7 @@
     <ApplicationIcon>ProvidentFoundations.ico</ApplicationIcon>
     <PlatformTarget>x64</PlatformTarget>
     <Title>Provident Foundations WPF Controls Library</Title>
-    <Version>0.5.0</Version>
+    <Version>11.98.3.0</Version>
     <Authors>Sam Jones</Authors>
     <Company>Provident Foundations</Company>
     <Product>Provident.Foundations.Wpf.Controls</Product>
@@ -19,6 +19,12 @@
     <PackageIcon>Nuget Package Logo For Applications.png</PackageIcon>
     <Copyright>Copyright © 2026 by Provider Foundations.  All rights reserved.</Copyright>
     <Platforms>AnyCPU;x64</Platforms>
+    <PackageProjectUrl>https://samjones.azurewebsites.net</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <RepositoryUrl>https://github.com/Provident-Foundations/Provident-Foundations-Wpf-Controls</RepositoryUrl>
+    <PackageLicenseFile>License.txt</PackageLicenseFile>
+    <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
   </PropertyGroup>
 
   <ItemGroup>
@@ -351,13 +357,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Include="..\..\Core\Provident Foundations Framework\Provident.Foundations\Nuget Package Logo For Applications.png">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
-  </ItemGroup>
-
-  <ItemGroup>
     <Resource Include="Resources\ASPFile.png" />
     <Resource Include="Resources\ASPGenericHandlerFile.png" />
     <Resource Include="Resources\ASPRazorFile.png" />
@@ -675,6 +674,22 @@
     <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageReference Include="Provident.Foundations" Version="11.98.3" />
     <PackageReference Include="Provident.Foundations.SqlServer" Version="11.98.3" />
+    <PackageReference Include="Provident.Foundations.VisualStudio" Version="11.98.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="License.txt">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="Nuget Package Logo For Applications.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Update="README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
 </Project>
